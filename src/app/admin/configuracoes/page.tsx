@@ -83,7 +83,7 @@ export default async function SettingsPage({ searchParams }: { searchParams?: Pr
             </form>
           </div>
           <div className="border border-[#A855F7]/30 bg-black/30 p-2">
-            <img className="aspect-[2/3] w-full object-cover" src={heroPosterUrl} alt="Preview da imagem principal da home" />
+            <img className="aspect-[2/3] w-full object-contain" src={heroPosterUrl} alt="Preview da imagem principal da home" />
           </div>
         </div>
       </Panel>

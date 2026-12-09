@@ -87,15 +87,15 @@ export default async function HomePage() {
             </div>
           </div>
           <div className="current-edition-card animate-float">
-            <div className="edition-card-meta">
+            {heroPosterUrl !== DEFAULT_HERO_POSTER_URL ? <div className="edition-card-meta">
               <span>Duelos</span>
               <span>Estrategia</span>
               <span>Habilidade</span>
               <span>Diversao</span>
-            </div>
+            </div> : null}
             <img
               src={heroPosterUrl}
-              alt={heroPosterUrl === DEFAULT_HERO_POSTER_URL ? "The Games Emporium — campeonato de FC26, 18 de novembro de 2026, às 19h, em Tapejara/RS" : activeEvent ? `Folder Nexus Arena - ${activeEvent.edition}` : "Folder da Nexus Arena"}
+              alt={heroPosterUrl === DEFAULT_HERO_POSTER_URL ? "The Games Emporium, campeonato de EA Sports FC 27. Nova data: 17 de dezembro de 2026, às 19h, no Emporium Premium, em Tapejara/RS. Inscrição de R$ 15 e entrada gratuita para assistir." : activeEvent ? `Folder Nexus Arena - ${activeEvent.edition}` : "Folder da Nexus Arena"}
               className="folder-image"
             />
           </div>
